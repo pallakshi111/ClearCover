@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClearCover — Insurance Made Simple</title>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="clearcover_favicon.svg">
+
+
+</head>
+<body>
+
+  <!-- ══════════════════════════════════
+       NAV
+  ══════════════════════════════════ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-shield-halved"></i></span>
+        <span class="logo-text">ClearCover</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#coverage">Coverage</a></li>
+        <li><a href="#analyzer">Analyzer</a></li>
+        <li><a href="#simulator">Simulator</a></li>
+        <li><a href="#translator">Translator</a></li>
+        
+      </ul>
+      <a href="#analyzer" class="btn-nav">Get Started</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#coverage">Coverage</a>
+      <a href="#analyzer">Analyzer</a>
+      <a href="#simulator">Simulator</a>
+      <a href="#translator">Translator</a>
+     
+    </div>
+  </nav>
+
+  <!-- ══════════════════════════════════
+       HERO
+  ══════════════════════════════════ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content reveal">
+      <div class="hero-badge"><i class="fa-solid fa-shield-halved"></i> Insurance Made Simple</div>
+      <h1>Insurance that<br/><span class="gradient-text">finally makes sense.</span></h1>
+      <p class="hero-sub">Stop drowning in policy jargon. ClearCover translates your insurance into plain language, visual insights, and real-world scenario simulations — so you always know exactly what you're covered for.</p>
+      <div class="hero-actions">
+        <a href="#analyzer" class="btn-primary"><i class="fa-solid fa-play"></i> Try the Demo</a>
+        <a href="#features" class="btn-ghost">See How It Works <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">94%</span><span class="stat-label">Clauses simplified</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">3min</span><span class="stat-label">Avg. read time</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Jargon free</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="hero-card glass-card">
+        <div class="hc-header">
+          <span class="hc-icon green"><i class="fa-solid fa-heart-pulse"></i></span>
+          <div>
+            <div class="hc-title">Health Insurance</div>
+            <div class="hc-sub">Star Health Premier</div>
+          </div>
+          <span class="hc-badge active">Active</span>
+        </div>
+        <div class="hc-meter">
+          <div class="hc-meter-label"><span>Coverage Used</span><span>₹2.4L / ₹10L</span></div>
+          <div class="hc-meter-bar"><div class="hc-meter-fill" style="width:24%"></div></div>
+        </div>
+        <div class="hc-tags">
+          <span class="tag green">Hospitalisation</span>
+          <span class="tag green">Surgery</span>
+          <span class="tag yellow">Dental</span>
+          <span class="tag red">Cosmetic</span>
+        </div>
+        <div class="hc-footer">
+          <span><i class="fa-regular fa-calendar"></i> Renews Jun 2026</span>
+          <span class="link-text">View Details <i class="fa-solid fa-arrow-right"></i></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       FEATURES
+  ══════════════════════════════════ -->
+  <section id="features">
+    <div class="section-label"><i class="fa-solid fa-star"></i> FEATURES</div>
+    <h2 class="section-title reveal">Everything you need to<br/><span class="gradient-text">understand your policy</span></h2>
+    <p class="section-sub reveal">Four powerful tools that turn confusing insurance documents into crystal-clear knowledge.</p>
+    <div class="features-grid">
+      <div class="feature-card glass-card reveal" data-delay="0">
+        <div class="feature-icon" style="--ic:#00e5a0"><i class="fa-solid fa-chart-pie"></i></div>
+        <h3>Coverage Visualizer</h3>
+        <p>Interactive color-coded tiles show exactly what's covered, what's partial, and what's excluded — at a glance.</p>
+        <a href="#coverage" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feature-card glass-card reveal" data-delay="100">
+        <div class="feature-icon" style="--ic:#ff6b6b"><i class="fa-solid fa-triangle-exclamation"></i></div>
+        <h3>Exclusions Clarity</h3>
+        <p>No more hidden surprises. We surface every exclusion in plain language with real-world examples you'll recognize.</p>
+        <a href="#exclusions" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feature-card glass-card reveal" data-delay="200">
+        <div class="feature-icon" style="--ic:#ffd93d"><i class="fa-solid fa-flask"></i></div>
+        <h3>Scenario Simulator</h3>
+        <p>Select a real-life situation — accident, dental, mental health — and instantly see your coverage, payout estimate, and explanation.</p>
+        <a href="#simulator" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+      <div class="feature-card glass-card reveal" data-delay="300">
+        <div class="feature-icon" style="--ic:#818cf8"><i class="fa-solid fa-language"></i></div>
+        <h3>Clause Translator</h3>
+        <p>Paste any insurance clause and get back a plain English version with a readability score and key terms highlighted.</p>
+        <a href="#translator" class="feature-link">Explore <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       HOW IT WORKS
+  ══════════════════════════════════ -->
+  <section id="how-it-works">
+    <div class="section-label"><i class="fa-solid fa-gear"></i> HOW IT WORKS</div>
+    <h2 class="section-title reveal">From confusion to<br/><span class="gradient-text">clarity in 3 steps</span></h2>
+    <div class="steps-row">
+      <div class="step reveal" data-delay="0">
+        <div class="step-num">01</div>
+        <div class="step-icon"><i class="fa-solid fa-file-arrow-up"></i></div>
+        <h3>Upload Your Policy</h3>
+        <p>Upload a PDF or paste your policy text. We parse every clause automatically.</p>
+      </div>
+      <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="step reveal" data-delay="150">
+        <div class="step-num">02</div>
+        <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <h3>We Translate It</h3>
+        <p>Our engine converts legal jargon into plain language and maps every coverage category visually.</p>
+      </div>
+      <div class="step-connector"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="step reveal" data-delay="300">
+        <div class="step-num">03</div>
+        <div class="step-icon"><i class="fa-solid fa-shield-check"></i></div>
+        <h3>Know Your Coverage</h3>
+        <p>Explore scenarios, check exclusions, and finally understand exactly what your policy does for you.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       COVERAGE VISUALIZER
+  ══════════════════════════════════ -->
+  <section id="coverage">
+    <div class="section-label"><i class="fa-solid fa-chart-pie"></i> COVERAGE VISUALIZER</div>
+    <h2 class="section-title reveal">See what's <span class="gradient-text">covered at a glance</span></h2>
+    <p class="section-sub reveal">Click any tile to see a plain-English explanation.</p>
+
+    <div class="coverage-legend reveal">
+      <span class="leg green"><i class="fa-solid fa-circle"></i> High Coverage (75–100%)</span>
+      <span class="leg yellow"><i class="fa-solid fa-circle"></i> Partial (25–74%)</span>
+      <span class="leg red"><i class="fa-solid fa-circle"></i> Not Covered / Excluded</span>
+    </div>
+
+    <div class="coverage-grid" id="coverageGrid"></div>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="coverageModal">
+      <div class="modal-box glass-card">
+        <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+        <div class="modal-icon" id="modalIcon"></div>
+        <h3 id="modalTitle"></h3>
+        <div class="modal-badge" id="modalBadge"></div>
+        <p id="modalDesc"></p>
+        <div class="modal-meta" id="modalMeta"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       EXCLUSIONS
+  ══════════════════════════════════ -->
+  <section id="exclusions">
+    <div class="section-label"><i class="fa-solid fa-ban"></i> EXCLUSIONS</div>
+    <h2 class="section-title reveal">What's <span class="gradient-text">NOT covered</span></h2>
+    <p class="section-sub reveal">No surprises. Every exclusion listed clearly, without the fine print.</p>
+    <div class="exclusions-grid" id="exclusionsGrid"></div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       POLICY ANALYZER (from insurance-made-simple)
+  ══════════════════════════════════ -->
+  <section id="analyzer">
+    <div class="section-label"><i class="fa-solid fa-magnifying-glass"></i> POLICY ANALYZER</div>
+    <h2 class="section-title reveal">Analyze your <span class="gradient-text">own policy</span></h2>
+    <p class="section-sub reveal">Paste your insurance policy text and get an instant plain-language breakdown, exclusion list, and scenario check.</p>
+
+    <div class="analyzer-inner">
+      <!-- Step 1: Input -->
+      <div class="analyzer-card">
+        <div class="analyzer-card-header">
+          <div class="analyzer-step-num">1</div>
+          <h3>Paste Your Insurance Policy</h3>
+        </div>
+        <div class="analyzer-card-body">
+          <textarea class="analyzer-textarea" id="policy-text" placeholder="Paste your insurance policy text here...&#10;&#10;For example: 'This policy covers hospitalization expenses up to ₹5,00,000 per year. Pre-existing conditions are not covered for the first 2 years. Claims must be filed within 30 days...'"></textarea>
+          <div class="analyzer-btn-row">
+            <button class="analyzer-btn primary" onclick="analyzePolicy()"><i class="fa-solid fa-magnifying-glass"></i> Analyze Policy</button>
+            <button class="analyzer-btn secondary" onclick="loadSample()">📋 Load Sample Policy</button>
+            <button class="analyzer-btn secondary" onclick="clearAll()">✕ Clear</button>
+          </div>
+          <div class="analyzer-spinner" id="spinner">
+            <div class="dot-spin"></div>
+            Analyzing your policy…
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Summary -->
+      <div class="analyzer-card output-section" id="summary-card">
+        <div class="analyzer-card-header">
+          <div class="analyzer-step-num">2</div>
+          <h3>Simplified Summary</h3>
+        </div>
+        <div class="analyzer-card-body">
+          <div id="stat-row" class="stat-row-2"></div>
+          <div class="summary-grid-2" id="summary-grid"></div>
+          <div id="risky-words-section"></div>
+        </div>
+      </div>
+
+      <!-- Step 3: Exclusions -->
+      <div class="analyzer-card output-section" id="exclusions-card">
+        <div class="analyzer-card-header">
+          <div class="analyzer-step-num">3</div>
+          <h3>What is NOT Covered</h3>
+        </div>
+        <div class="analyzer-card-body">
+          <div id="exclusions-list"></div>
+          <div id="exclusions-empty" class="empty-state-2" style="display:none;">
+            <div class="big">✅</div>
+            <p>No major exclusions detected in this text.<br>Always read the full policy document.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 4: Scenario -->
+      <div class="analyzer-card output-section" id="scenario-card">
+        <div class="analyzer-card-header">
+          <div class="analyzer-step-num">4</div>
+          <h3>Try a Scenario</h3>
+        </div>
+        <div class="analyzer-card-body">
+          <p style="font-size:14px; color:var(--text2); margin-bottom:16px;">Select a real-life scenario and see whether your policy would cover it.</p>
+          <div class="scenario-controls-2">
+            <select class="scenario-select-2" id="scenario-select">
+              <option value="">— Choose a scenario —</option>
+              <option value="hospitalization">🏥 Hospitalization (planned surgery)</option>
+              <option value="emergency">🚨 Emergency room visit</option>
+              <option value="accident">🚗 Road accident / injury</option>
+              <option value="theft">🔓 Theft / stolen items</option>
+              <option value="fire">🔥 Fire damage to property</option>
+              <option value="preexisting">💊 Pre-existing illness flare-up</option>
+              <option value="mental">🧠 Mental health treatment</option>
+              <option value="maternity">🤱 Maternity / childbirth</option>
+              <option value="cosmetic">💅 Cosmetic surgery</option>
+              <option value="dental">🦷 Dental treatment</option>
+            </select>
+            <button class="analyzer-btn primary" onclick="runScenario()"><i class="fa-solid fa-play"></i> Check Scenario</button>
+          </div>
+          <div id="verdict-box"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       SCENARIO SIMULATOR
+  ══════════════════════════════════ -->
+  <section id="simulator">
+    <div class="section-label"><i class="fa-solid fa-flask"></i> SCENARIO SIMULATOR</div>
+    <h2 class="section-title reveal">What if something <span class="gradient-text">happens to you?</span></h2>
+    <p class="section-sub reveal">Select a real-life scenario and see your coverage instantly.</p>
+
+    <div class="sim-container reveal">
+      <div class="sim-scenarios" id="simScenarios"></div>
+      <div class="sim-result glass-card" id="simResult">
+        <div class="sim-placeholder">
+          <i class="fa-solid fa-hand-pointer"></i>
+          <p>Select a scenario to see your coverage</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       CLAUSE TRANSLATOR
+  ══════════════════════════════════ -->
+  <section id="translator">
+    <div class="section-label"><i class="fa-solid fa-language"></i> CLAUSE TRANSLATOR</div>
+    <h2 class="section-title reveal">From <span class="gradient-text">legalese to English</span></h2>
+    <p class="section-sub reveal">Click any clause to see what it actually means — no law degree required.</p>
+
+    <div class="translator-grid" id="translatorGrid"></div>
+  </section>
+
+  <!-- ══════════════════════════════════
+       TEAM
+  ══════════════════════════════════ -->
+  
+
+  <!-- ══════════════════════════════════
+       FOOTER
+  ══════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon"><i class="fa-solid fa-shield-halved"></i></span>
+        <span class="logo-text">ClearCover</span>
+      </div>
+      <p class="footer-tagline">Insurance that finally makes sense.</p>
+      <p class="footer-note">Built with ❤️ · Demo project · Not a real insurance product</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+<script src="script.js"></script>
+</body>
+</html>

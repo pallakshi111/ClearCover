@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <path d="M50 6 C65 12, 80 16, 88 20 V45 C88 70, 70 88, 50 94 C30 88, 12 70, 12 45 V20 C20 16, 35 12, 50 6 Z" fill="#0fdc9f"/>
+  <path d="M50 18 C60 22, 70 25, 76 28 V45 C76 64, 64 78, 50 84 L50 18 Z" fill="#0b0f14"/>
+  <text x="50" y="62" font-size="38" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="bold">C</text>
+</svg>
