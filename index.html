@@ -262,54 +262,8 @@
         </div>
       </div>
 
-      <!-- Step 4: Scenario -->
-      <div class="analyzer-card output-section" id="scenario-card">
-        <div class="analyzer-card-header">
-          <div class="analyzer-step-num">4</div>
-          <h3>Try a Scenario</h3>
-        </div>
-        <div class="analyzer-card-body">
-          <p style="font-size:14px; color:var(--text2); margin-bottom:16px;">Select a real-life scenario and see whether your policy would cover it.</p>
-          <div class="scenario-controls-2">
-            <select class="scenario-select-2" id="scenario-select">
-              <option value="">— Choose a scenario —</option>
-              <option value="hospitalization">🏥 Hospitalization (planned surgery)</option>
-              <option value="emergency">🚨 Emergency room visit</option>
-              <option value="accident">🚗 Road accident / injury</option>
-              <option value="theft">🔓 Theft / stolen items</option>
-              <option value="fire">🔥 Fire damage to property</option>
-              <option value="preexisting">💊 Pre-existing illness flare-up</option>
-              <option value="mental">🧠 Mental health treatment</option>
-              <option value="maternity">🤱 Maternity / childbirth</option>
-              <option value="cosmetic">💅 Cosmetic surgery</option>
-              <option value="dental">🦷 Dental treatment</option>
-            </select>
-            <button class="analyzer-btn primary" onclick="runScenario()"><i class="fa-solid fa-play"></i> Check Scenario</button>
-          </div>
-          <div id="verdict-box"></div>
-        </div>
-      </div>
-    </div>
-  </section>
+     
 
-  <!-- ══════════════════════════════════
-       SCENARIO SIMULATOR
-  ══════════════════════════════════ -->
-  <section id="simulator">
-    <div class="section-label"><i class="fa-solid fa-flask"></i> SCENARIO SIMULATOR</div>
-    <h2 class="section-title reveal">What if something <span class="gradient-text">happens to you?</span></h2>
-    <p class="section-sub reveal">Select a real-life scenario and see your coverage instantly.</p>
-
-    <div class="sim-container reveal">
-      <div class="sim-scenarios" id="simScenarios"></div>
-      <div class="sim-result glass-card" id="simResult">
-        <div class="sim-placeholder">
-          <i class="fa-solid fa-hand-pointer"></i>
-          <p>Select a scenario to see your coverage</p>
-        </div>
-      </div>
-    </div>
-  </section>
 
   <!-- ══════════════════════════════════
        CLAUSE TRANSLATOR
